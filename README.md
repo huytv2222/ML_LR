@@ -8,7 +8,7 @@ Code minh họa cho loạt bài giảng Machine Learning dành cho sinh viên ca
 
 | # | Chủ đề | Nội dung hiện có |
 | --- | --- | --- |
-| 1 | [Nhập môn: Machine Learning là gì](01-nhap-mon/) | Bài 1: Hồi quy tuyến tính – dự đoán giá nhà · [Video](https://youtu.be/97n6omL9Ajk) |
+| 1 | [Nhập môn: Machine Learning là gì](01-nhap-mon/) | Bài 1: Hồi quy tuyến tính – dự đoán giá nhà · [Video](https://youtu.be/Nq3G_pkt_5Q) |
 | 2 | [Mô hình học như thế nào: loss và tối ưu](02-loss-va-toi-uu/) | Đang soạn |
 | 3 | [Nơ-ron và mạng nơ-ron](03-mang-no-ron/) | Đang soạn |
 | 4 | [Đánh giá mô hình và chống overfitting](04-danh-gia-overfitting/) | Đang soạn |
