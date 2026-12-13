@@ -2,7 +2,7 @@
 
 **Bài 1: Hồi quy tuyến tính – máy học định giá căn hộ như thế nào?**
 
-▶️ **Video (1 phút 45 giây, lời đọc tiếng Việt):** https://youtu.be/97n6omL9Ajk
+▶️ **Video (1 phút 45 giây, lời đọc tiếng Việt, bật CC để xem phụ đề):** https://youtu.be/Nq3G_pkt_5Q
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/huytv2222/ML_LR/blob/main/01-nhap-mon/hoi_quy_gia_nha.ipynb)
 
