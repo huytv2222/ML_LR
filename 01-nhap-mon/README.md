@@ -2,6 +2,10 @@
 
 **Bài 1: Hồi quy tuyến tính – máy học định giá căn hộ như thế nào?**
 
+▶️ **Video (1 phút 45 giây, lời đọc tiếng Việt):** https://youtu.be/97n6omL9Ajk
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/huytv2222/ML_LR/blob/main/01-nhap-mon/hoi_quy_gia_nha.ipynb)
+
 | File | Nội dung |
 | --- | --- |
 | `hoi_quy_gia_nha.py` | Code NumPy khoảng 15 dòng: dữ liệu 10 căn hộ, gradient descent, dự đoán căn 95 m² |
